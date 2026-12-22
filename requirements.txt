@@ -1,0 +1,14 @@
+langgraph
+langchain-groq
+python-dotenv
+pydantic
+streamlit
+langgraph-checkpoint-sqlite
+langsmith
+langchain-tavily
+tavily-python
+langchain-community
+faiss-cpu
+pypdf
+langchain-text-splitters
+langchain-google-genai
